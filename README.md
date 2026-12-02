@@ -33,5 +33,5 @@ Software testing project covering test documentation, test cases, bug reports, a
 
 ## Contact
 
-- **GitHub:** [GrAnD14](https://github.com/GrAnD14)
+- **GitHub:** [Daniel Josephe](https://github.com/daniel-josephe)
 - **Telegram:** [@daniel_josephe](https://t.me/daniel_josephe)
